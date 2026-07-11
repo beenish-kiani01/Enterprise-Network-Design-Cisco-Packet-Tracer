@@ -115,3 +115,26 @@ The Cisco Packet Tracer project file (`.pkt`) is included in this repository.
 **Beenish Kiani**
 
 Aspiring Network Engineer passionate about networking, cybersecurity, and enterprise infrastructure.
+---
+
+# 📸 Project Screenshots
+
+## Complete Network Topology
+
+![Complete Network Topology](images/network-topology.png)
+
+## Website
+
+![Website](images/website.png)
+
+## Ping Test
+
+![Ping Test](images/Ping-test.png)
+
+## FTP Login
+
+![FTP Login](images/ftp-login.png)
+
+## Email Test
+
+![Email Test](images/email-test.png)
