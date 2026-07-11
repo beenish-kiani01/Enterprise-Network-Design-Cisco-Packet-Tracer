@@ -1,13 +1,13 @@
 
 # Enterprise Network Design and Implementation using Cisco Packet Tracer
 
-## 📌 Project Overview
+## Project Overview
 
 This project demonstrates the design and implementation of a small enterprise network using Cisco Packet Tracer. The network is segmented into multiple VLANs representing different departments, with centralized services including DHCP, DNS, Web, FTP, and Email servers. Inter-VLAN communication is achieved using Router-on-a-Stick, enabling secure and efficient communication across the network.
 
 ---
 
-## 🎯 Objectives
+## Objectives
 
 - Design a scalable enterprise network.
 - Implement VLAN-based network segmentation.
@@ -18,7 +18,7 @@ This project demonstrates the design and implementation of a small enterprise ne
 
 ---
 
-## 🏢 Network Architecture
+## Network Architecture
 
 The network consists of:
 
@@ -35,7 +35,7 @@ The network consists of:
 
 ---
 
-## 🌐 VLAN Configuration
+## VLAN Configuration
 
 | VLAN | Department | Network |
 |------|------------|----------------|
@@ -47,7 +47,7 @@ The network consists of:
 
 ---
 
-## ⚙️ Technologies Used
+## Technologies Used
 
 - Cisco Packet Tracer
 - VLAN Configuration
@@ -64,7 +64,7 @@ The network consists of:
 
 ---
 
-## 🚀 Features
+## Features
 
 - VLAN segmentation for different departments.
 - Inter-VLAN communication using Router-on-a-Stick.
@@ -77,7 +77,7 @@ The network consists of:
 
 ---
 
-## 🧪 Testing Performed
+## Testing Performed
 
 - ✅ Inter-VLAN Ping
 - ✅ DHCP IP Assignment
@@ -89,7 +89,7 @@ The network consists of:
 
 ---
 
-## 💻 Skills Demonstrated
+## Skills Demonstrated
 
 - Enterprise Network Design
 - Routing & Switching
@@ -104,20 +104,20 @@ The network consists of:
 
 ---
 
-## 📂 Project File
+## Project File
 
 The Cisco Packet Tracer project file (`.pkt`) is included in this repository.
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Beenish Kiani**
 
 Aspiring Network Engineer passionate about networking, cybersecurity, and enterprise infrastructure.
 ---
 
-# 📸 Project Screenshots
+# Project Screenshots
 
 ## Complete Network Topology
 
